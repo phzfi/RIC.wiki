@@ -1,5 +1,7 @@
 https://www.joedog.org/siege-home/
 
+Note! Siege does not run on windows!!! We decided this was not a problem for this project.
+
 As a group we decided that the Siege program met our needs well.
 
 With Siege we are able to do the following well:
