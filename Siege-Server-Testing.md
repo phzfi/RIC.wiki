@@ -26,6 +26,9 @@ Lifting the server siege...      done.
 
 
 
-* We can create separate logs which include the transaction time per transaction as well as the URL used for that transaction. We decided that with a little script we can also give each transaction an artificial timestamp if necessary.
+* We can create separate logs which include the transaction time per transaction as well as the URL used for that transaction. We decided that with a little script we can also give each transaction an artificial timestamp if necessary. Example of such transaction log is as follows:
 
+* HTTP/1.1 200   0.03 secs:  372693 bytes ==> GET  /images/4193997844_5302d929a6_o.jpg
+
+* Siege automatically updates the same log with new tests, so a simple script must be used to save the log somewhere else with a separate name as well as clearing the current log if the test is changed.
 
