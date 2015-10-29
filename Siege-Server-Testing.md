@@ -10,18 +10,19 @@ We can also stress test for a certain period of time where Siege sends as many r
 * The tests gives us the following information:
 Lifting the server siege...      done.
 
-Transactions:                   2744 hits
-Availability:                 100.00 %
-Elapsed time:                  59.92 secs
-Data transferred:             975.29 MB
-Response time:                  0.02 secs
-Transaction rate:              45.79 trans/sec
-Throughput:                    16.28 MB/sec
-Concurrency:                    1.00
-Successful transactions:        2744
-Failed transactions:               0
-Longest transaction:            0.08
-Shortest transaction:           0.01
+
+* Transactions:                   2744 hits
+* Availability:                 100.00 %
+* Elapsed time:                  59.92 secs
+* Data transferred:             975.29 MB
+* Response time:                  0.02 secs
+* Transaction rate:              45.79 trans/sec
+* Throughput:                    16.28 MB/sec
+* Concurrency:                    1.00
+* Successful transactions:        2744
+* Failed transactions:               0
+* Longest transaction:            0.08
+* Shortest transaction:           0.01
 
 
 
