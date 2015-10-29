@@ -7,7 +7,7 @@ With Siege we are able to do the following well:
 is a plain text document which contains a list of target URLS.
 * We can control the quantity of concurrent users during the tests as well as the number of transactions per user.
 We can also stress test for a certain period of time where Siege sends as many requests as possible for the quantity of concurrent users given for a certain period of time. -c25 -r50 -f testURLS.txt 
-* The tests gives us the following information:
+* The tests gives us the following information which we can save to logs:
 Lifting the server siege...      done.
 
 
