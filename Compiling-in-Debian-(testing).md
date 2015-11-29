@@ -35,4 +35,9 @@ http://askubuntu.com/questions/251950/imagemagick-convert-cant-convert-to-webp/2
     cd ~/go/src/github.com/phzfi/RIC
     go test ./...
 
+
 This page may be missing things but at least it outlines how to get RIC to actually compile with webp support.
+
+It doesn't matter wether you go get the repositories before or after compiling imagick. You can also run RIC/scripts/setup.sh before compiling imagick if you wish to.
+
+Actually this process should be included in the setup.sh
