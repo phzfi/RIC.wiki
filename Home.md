@@ -2,6 +2,7 @@ Welcome to the RIC wiki!
 
 Demo: 
 - http://ric.phz.fi:8005/31.webp?width=200&height=200
+- Usage:
 * Please provide image id (1-31)
 * Format .jpg or .webp
 * Height
