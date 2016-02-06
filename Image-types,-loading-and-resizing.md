@@ -1,4 +1,6 @@
+Outdated info
 
+<del>
 This page at least tries to document the features currently in **"TASK-#1"** -branch
 
 ##Image types
@@ -23,3 +25,4 @@ Basically a byte array that can be served to a client as is. These should be cac
 Returns an Image-object from file. The returned Image-object should be stored/cached so resized versions and blobs can be generated from it easily
 ### LoadImage(url)
 Returns an Image-object from Web. The returned Image-object should be stored/cached so resized versions and blobs can be generated from it easily
+</del>
