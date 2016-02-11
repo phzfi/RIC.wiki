@@ -13,3 +13,7 @@ Metadata might or might not be preserved when modifying images with ImageMagick.
 
 * Other metadata than EXIF
  * ?
+
+UPDATE: 
+* Image.Convert()
+ * JPEG->TIFF: Preserves EXIF-metadata in resulting MagickWand, but blobbing and WriteImage loses that data.
