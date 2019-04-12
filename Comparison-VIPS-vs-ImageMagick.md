@@ -43,4 +43,4 @@ RIC with VIPS:
     Longest transaction:            3.38
     Shortest transaction:           0.00
 
-How ever VIPS does not support lanczos filtering or liquid rescale natively. Therefore for better quality and liquid resize ImageMagick would be needed.
+How ever VIPS does not support liquid rescale natively. Therefore for liquid resize ImageMagick would be needed.
